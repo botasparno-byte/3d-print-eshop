@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Tisk na zakázku & E-shop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">3D<span>PRINT</span>.CZ</div>
+    <nav>
+      <a href="#katalog">E-shop</a>
+      <a href="#zakazka">Tisk na zakázku</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Zakázkový 3D tisk & hotové modely</h1>
+      <p>Rychlá a přesná výroba dílů z PLA, PETG, ASA i TPU. Karlovarský kraj i zaslání po celé ČR.</p>
+      <a href="#zakazka" class="btn">Poptat vlastní tisk</a>
+    </section>
+
+    <section id="katalog" class="section">
+      <h2>Vybrané modely v e-shopu</h2>
+      <div id="product-grid" class="grid">
+        <!-- Produkty se načtou automaticky z products.json -->
+      </div>
+    </section>
+
+    <section id="zakazka" class="section">
+      <h2>Poptávka tisku na zakázku</h2>
+      <form id="order-form" class="card form">
+        <label>
+          Jméno a příjmení *
+          <input type="text" name="name" required placeholder="Jan Novák">
+        </label>
+
+        <label>
+          E-mail *
+          <input type="email" name="email" required placeholder="vas@email.cz">
+        </label>
+
+        <label>
+          Materiál
+          <select name="material">
+            <option value="PLA">PLA (dekorace, běžné díly)</option>
+            <option value="PETG">PETG (mechanická zátěž, funkční díly)</option>
+            <option value="ASA">ASA (exteriér, UV a teplotní odolnost)</option>
+            <option value="TPU">TPU (pružné díly)</option>
+          </select>
+        </label>
+
+        <label>
+          Odkaz na model (STL / 3MF / Printables / MakerWorld)
+          <input type="url" name="modelUrl" placeholder="https://...">
+        </label>
+
+        <label>
+          Poznámka (barva, počet kusů, rozměry)
+          <textarea name="note" rows="3" placeholder="Např. černá barva, 2 kusy, pevná výplň..."></textarea>
+        </label>
+
+        <button type="submit" class="btn">Odeslat poptávku</button>
+        <p id="form-status" class="status-msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 3D Tisk na zakázku – prototyp webové platformy</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

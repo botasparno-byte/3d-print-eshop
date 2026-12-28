@@ -1,0 +1,34 @@
+[
+  {
+    "id": "p1",
+    "name": "Organizér na stůl (Hexagon)",
+    "material": "PLA Matte",
+    "printTime": "4h 30m",
+    "price": "290 Kč",
+    "description": "Modulární držák na tužky, kabely a drobnosti z dílny."
+  },
+  {
+    "id": "p2",
+    "name": "Držák na sluchátka pod stůl",
+    "material": "PETG",
+    "printTime": "2h 15m",
+    "price": "190 Kč",
+    "description": "Pevný úchyt se zesíleným profilem, odolný proti zlomení."
+  },
+  {
+    "id": "p3",
+    "name": "Ochranný kryt / držák na míru",
+    "material": "ASA / TPU",
+    "printTime": "dle modelu",
+    "price": "od 150 Kč",
+    "description": "Odolné díly do auta, na zahradu nebo pro elektroniku a robotiku."
+  },
+  {
+    "id": "p4",
+    "name": "Dárková litofánie (foto lampička)",
+    "material": "PLA Bílá",
+    "printTime": "6h 00m",
+    "price": "450 Kč",
+    "description": "Vlastní fotka převedená do 3D reliéfu, který se zobrazí po podsvícení."
+  }
+]
